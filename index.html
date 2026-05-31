@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Dice Roller</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="hud-bl">
+      <div class="hud-block">
+        <div class="hud-label">Zůstatek</div>
+        <div class="hud-value" id="balance">1000</div>
+      </div>
+      <div class="hud-block">
+        <div class="hud-label">Sázka</div>
+        <div class="bet-toggle">
+          <button class="bet-btn" data-bet="10">10</button>
+          <button class="bet-btn active" data-bet="100">100</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="hud-history">
+      <div class="hud-label">Historie</div>
+      <ul id="historyList"></ul>
+    </div>
+
+    <div id="resultMsg"></div>
+
+    <button id="rollBtn">Hrát</button>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
